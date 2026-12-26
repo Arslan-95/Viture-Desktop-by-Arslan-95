@@ -4,6 +4,8 @@ Your real laptop screen, pinned in space, in VITURE glasses. Light, free, no vir
 
 ## [⬇ Download for Windows](https://github.com/Arslan-95/Viture-Desktop-by-Arslan-95/releases/latest/download/Viture-Desktop-By-Arslan-95.zip)
 
+**First, install the glasses driver:** install VITURE Liquid or SpaceWalker once, the driver comes with them. Then close them.
+
 Unpack the ZIP, open `Viture-Desktop-By-Arslan-95.exe`, press **Launch**.
 
 ![The app with the screen running](docs/app.png)
@@ -61,14 +63,15 @@ On my laptop (i7-13700H, Intel Iris Xe + RTX 4060) it holds a steady 120 frames 
 
 ## Install
 
-1. [Download the ZIP](https://github.com/Arslan-95/Viture-Desktop-by-Arslan-95/releases/latest/download/Viture-Desktop-By-Arslan-95.zip) and unpack it anywhere, for example into Documents. All versions are in [Releases](https://github.com/Arslan-95/Viture-Desktop-by-Arslan-95/releases).
-2. Close SpaceWalker and other apps that use the glasses. Only one app can use them at a time.
-3. Connect the glasses with the USB-C cable, open the app and press **Launch**.
-4. Look straight ahead and press **Ctrl + Alt + R**.
+1. **Install the glasses driver.** Windows does not have it, and without it the app cannot reach the glasses. It is installed together with VITURE's own Windows apps: install **VITURE Liquid** or **SpaceWalker** once, with the glasses connected. You don't need to use them afterwards.
+2. [Download the ZIP](https://github.com/Arslan-95/Viture-Desktop-by-Arslan-95/releases/latest/download/Viture-Desktop-By-Arslan-95.zip) and unpack it anywhere, for example into Documents. All versions are in [Releases](https://github.com/Arslan-95/Viture-Desktop-by-Arslan-95/releases).
+3. Close Liquid, SpaceWalker and other apps that use the glasses. Only one app can use them at a time.
+4. Connect the glasses with the USB-C cable, open the app and press **Launch**.
+5. Look straight ahead and press **Ctrl + Alt + R**.
 
 Windows may say "unknown publisher", because the app is not signed.
 
-If the glasses are never found, their Windows driver may be missing. On the test laptop it appeared after installing another app for VITURE glasses.
+**The glasses are connected, but the app doesn't start?** Open Device Manager. If a VITURE device has a yellow mark, the driver is missing: go back to step 1.
 
 6DoF uses the cameras in the glasses, so it needs some light and things to look at.
 
