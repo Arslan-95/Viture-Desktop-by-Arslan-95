@@ -1,0 +1,11 @@
+Viture Desktop By Arslan-95
+Copyright 2026 Arslan Sarakaev (https://github.com/Arslan-95)
+
+This is an unofficial app. It is not made, certified or endorsed by VITURE Inc.
+VITURE is a trademark of its owner.
+
+The app uses the VITURE XR Glasses SDK, copyright VITURE Inc. The SDK is not part
+of this source code and is not covered by the Apache License. It is licensed
+separately by VITURE and must be obtained from https://www.viture.com/developer.
+Ready-made downloads contain the SDK's runtime files, for use only as a part of
+this app, together with VITURE's own LICENSE and NOTICE (in the sdk folder).

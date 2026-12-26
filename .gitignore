@@ -1,0 +1,16 @@
+# VITURE SDK: licensed separately, must not be published here
+/sdk/
+*.dll
+*.lib
+
+# Builds
+/dist/
+*.exe
+*.obj
+*.res
+*.zip
+
+# Written by the app on this computer
+log.txt
+motion.csv
+settings.ini
